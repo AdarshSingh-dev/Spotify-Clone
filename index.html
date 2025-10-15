@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" href="./assets/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cssproject.css">
+</head>
+<body>
+    <div class="main">
+        <div class="side-panal">
+            <div class="home">
+                <div class="box1">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="box2">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="nav">
+                    <div class="lib">
+                        <img src="./assets/library_icon.png" alt="library">
+                        <a href="#">Your library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="lib-box1">
+                        <p style="font-weight: 600;">Create your first playlist</p>
+                        <p style="opacity: 0.8;">It's easy we'll help you</p>
+                        <button class="badges" style="font-weight: 550;">Create playlist</button>
+                    </div>
+                    <div class="lib-box2">
+                        <p style="font-weight: 600;">Let's find some podcast to follow</p>
+                        <p style="opacity: 0.8;">we'll keep you updated on new episodes</p>
+                        <button class="badges" style="font-weight: 550;">Brouse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-containt">
+            <div class="main-nav">
+                <div class="nav-options">
+                    <img class="hide" src="./assets/backward_icon.png">
+                    <img src="./assets/forward_icon.png">
+                </div>
+                <div class="nav-icons">
+                    <button class="main-badges hide" style="font-weight: 550;">Explore Premium</button>
+                    <button class="main-badges dark" style="font-weight: 550;"><i class="fa-regular fa-circle-down" style="margin-right: 5px;"></i>Install App</button>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+            </div>
+            <div class="main-cards">
+                <h2>Recently played</h2>
+                <div class="card-container">
+                    <div class="cards">
+                        <img src="./assets/card1img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                </div>
+                <h2>Trending now near you</h2>
+                <div class="card-container">
+                    <div class="cards">
+                        <img src="./assets/card2img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                    <div class="cards">
+                        <img src="./assets/card3img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                    <div class="cards">
+                        <img src="./assets/card4img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                    <div class="cards">
+                        <img src="./assets/card1img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                </div>
+                <h2>Featured Charts</h2>
+                <div class="card-container">
+                    <div class="cards">
+                        <img src="./assets/card5img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                    <div class="cards">
+                        <img src="./assets/card6img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                    <div class="cards">
+                        <img src="./assets/card1img.jpeg">
+                        <h4>Top 50-Global</h4>
+                        <p style="opacity: 0.75;">your daily updates of the most ...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="music-player">
+            <div class="left-side">
+                <div class="left-box1">
+                    <img src="./assets/card2img.jpeg">
+                </div>
+                <div class="left-box2">
+                    <div class="box1">
+                        <p>Day Light</p>
+                        <p>David Kushner</p>
+                    </div>
+                    <div class="box2">
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="music-controler">
+                <div class="music-icons">
+                    <img src="./assets/player_icon1.png">
+                    <img src="./assets/player_icon2.png">
+                    <img class="play" src="./assets/player_icon3.png">
+                    <img src="./assets/player_icon4.png">
+                    <img src="./assets/player_icon5.png">
+                </div>
+                <div class="progress-bar">
+                    <span>00:00</span>
+                    <input type="range" min="0" max="100" step="1" style="width: 80%;">
+                    <span>3:55</span>
+                </div>
+            </div>
+            <div class="right-side">
+                <div class="options">
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-solid fa-microphone"></i>
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="sound-range">
+                    <span><i class="fa-solid fa-volume-high"></i></span>
+                    <input class="sound" type="range" min="0" max="100" step="1">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

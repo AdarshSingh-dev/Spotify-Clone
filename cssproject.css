@@ -1,0 +1,285 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0px;
+    overflow: hidden;
+  }
+.main {
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    height: 100vh;
+}
+.side-panal{
+    background-color: #000;
+    width: 300px;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    margin: 0.5rem;
+}
+.home{
+    background-color: #121212;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 0.5rem;
+}
+.box1{
+    padding: 0.5rem;
+}
+.box2{
+    padding: 0.5rem;
+    opacity: 0.75;
+}
+.box2:hover{
+    opacity: 1;
+}
+.box1 a{
+    text-decoration: none;
+    color: #fff;
+    margin-left: 0.75rem;
+}
+.box2 a{
+    text-decoration: none;
+    color: #fff;
+    margin-left: 0.75rem;
+}
+.library{
+    background-color: #121212;
+    flex: 1;/*flex 1 ka mtlb hai baaki bachi jaghe ko le lena or isko flex-grow bhi
+            bolte hai, esehi felx-shrink bhi hota hai usme srink kerta hai ,
+            flex-basis bhi hota hai uska mtlb hota hai initial kitna size denge
+            ager row me hai flex to wo row wise badta hai nahi to coloum me ho to
+            column wise*/
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.library .nav{
+    display: flex;
+    justify-content: space-between;/* justify-content flex or grid dono ke liye 
+                                     use hota hai or justify-item grid ke liye*/
+}
+.lib{
+    opacity: 0.75;
+}
+.lib:hover{
+    opacity: 1;
+}
+.icons i{
+    opacity: 0.75;
+}
+.icons i:hover{
+    opacity: 1;
+}
+.library .nav i{
+    padding-right: 1rem;
+    font-size: 1.25rem;
+}
+.nav img{
+    height: 18px;
+    cursor: pointer;
+}
+.library .nav a{
+    text-decoration: none;
+    color: #fff;
+    padding-left: 1rem;
+    font-weight: 600;
+}
+.lib-box1{
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    line-height: 2rem;
+}
+.lib-box1 button{
+    border: none;
+    border-radius: 1rem;
+    height: 1.75rem;
+}
+.lib-box2{
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    line-height: 2rem;
+}
+.lib-box2 button{
+    border: none;
+    border-radius: 1rem;
+    height: 1.75rem;
+}
+.main-containt{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    margin-top: 8px;
+    padding: 0 1rem 1rem 1rem;
+}
+.main-nav{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+    background-color: #121212;
+    padding: 1rem 0 0.5rem 0;
+}
+.main-badges{
+    border: none;
+    border-radius: 1rem;
+    height: 1.75rem;
+    margin-right: 1rem;
+}
+.dark{
+    background-color: #000;
+    color: #fff;
+}
+@media (max-width: 1000px){
+    .hide{
+        display: none;
+    }
+}
+.main-cards{
+    margin-top: 1rem;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-container .cards{
+    width: 150px;
+    background-color: #232323;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    padding: 0.5rem;
+    line-height: 1.5rem;
+}
+.card-container .cards img{
+    width: 100%;
+    border-radius: 0.25rem;
+}
+.footer{
+    height: 300px;
+    display: flex;
+    align-items: center;
+}
+.footer .line{
+    width: 90%;
+    height: 30%;
+    border-top: 1px solid;
+}
+.music-player{
+    background-color: #000;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 70px;
+    display: flex;
+}
+.left-side{
+    width: 25%;
+    display: flex;
+}
+.left-box1{
+    height: 65px;
+    width: 65px;
+    margin: 2px;
+}
+.left-box1 img{
+    height: 100%;
+}
+.left-box2 .box1{
+    margin-top: 8px;
+    font-size: 10px;
+    line-height: 15px;
+}
+.left-box2 .box2 i{
+    margin-top: 8px;
+    margin-right: 8px;
+}
+.left-box2{
+    display: flex;
+    justify-content: space-between;
+}
+.music-controler{
+    width: 50%;
+    justify-content: center;
+}
+.music-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem 0 0.5rem 0;
+}
+.music-controler img{
+    height: 1rem;
+    padding-right: 0.75rem;
+    opacity: 0.8;
+}
+.music-controler img:hover{
+    opacity: 1;
+    height: 1.25rem;
+}
+.music-controler .play{
+    height: 2rem;
+    opacity: 1;
+}
+.music-controler .play:hover{
+    height: 2.2rem;
+}
+.progress-bar{
+    display: flex;
+    align-items: center;
+}
+.progress-bar input{
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.progress-bar input::-webkit-slider-runnable-track{
+    background-color: #fff;
+    border-radius: 100px;
+    height: 0.25rem;
+}
+.progress-bar input::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -0.15rem;
+    z-index: 5;
+}
+.right-side{
+    width: 25%;
+    display: flex;
+    align-items: center;/*ye hota hai column me center me lane ke liye*/
+    justify-content: center;/*ye hota hai row me center me lane ke liye*/
+}
+.right-side i{
+    margin-right: 0.65rem;
+}
+.sound-range{
+    display: flex;
+    align-items: center;
+}
+.sound {
+    appearance: none;
+}
+.sound::-webkit-slider-runnable-track{
+    border-radius: 100px;/*ye nahi ho raha pata nahi kyu*/
+    height: 0.25rem;
+}
+.sound::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    border-radius: 50%;
+    background-color: #e60c0c;
+    margin-top: -0.4rem;
+    cursor: pointer;
+    z-index: 5;
+}
